@@ -1,0 +1,2 @@
+Los Gestores 
+El controlador no debe llevar mucho dentro de él, porque sólo controla, por lo tanto estas clases, que podemos llamar gestores, se encargan de trabajar con la información y hacer lo necesario para mantener y dar respuesta a todos los elementos que necesitan de los datos. Podíamos haber hecho un solo Gestor de toda la información pero nos parecía mejor dividir, nos da una visión más libre e incide en nuestra idea inicial de generar clases como solución para muchos problemas
