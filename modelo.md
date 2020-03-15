@@ -1,0 +1,4 @@
+La estructura de modelo
+En el modelo existe la clase abstracta Alojamiento, porque nunca se instancia, todos los alojamientos son Bungalows o Caravanas
+Los responsables me obligan a tener algo común en la jerarquía, podíamos hacer que Alojamiento y Cliente tuviesen una clase común, solución errónea por dos motivos: primero la relación entre ellos no tiene nada en común, sería artificial. Segundo, la posible clase que fuese padre de Alojamiento y Cliente no tiene ningún atributo (que podamos encontrar en el texto) por lo tanto no es una clase y eso nos lleva a la Interfaz Responsable.
+La Estancia determina el periodo que un Alojamiento se encuentra ocupado, sin muchos controles, el hecho de que no sepamos el tipo de responsable, a priori, que va a tomar una instancia concreta de la clase Estancia, nos obliga a usar la Interface Responsable, que comparten Alojamiento y Cliente (porque, según el texto, ambos pueden ser responsables de la Estancia)
